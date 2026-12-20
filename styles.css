@@ -330,6 +330,21 @@ body {
   font-size: 0.85rem;
 }
 
+.about-photo {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  background: var(--bg);
+  margin-bottom: 0.25rem;
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .detail-list {
   list-style: none;
   display: flex;
