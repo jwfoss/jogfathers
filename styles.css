@@ -330,19 +330,37 @@ body {
   font-size: 0.85rem;
 }
 
+#modal-about .modal-panel {
+  max-width: 31rem;
+  padding: clamp(1.25rem, 3dvh, 2rem) clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+#modal-about .modal-title {
+  margin-bottom: 0.85rem;
+}
+
+#modal-about .modal-body {
+  gap: 0.65rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
 .about-photo {
-  width: 100%;
+  width: min(100%, 380px, calc(26dvh * 1.78));
+  aspect-ratio: 16 / 9;
+  margin: 0 auto 0.25rem;
   border: 1px solid var(--border);
   border-radius: 2px;
   overflow: hidden;
   background: var(--bg);
-  margin-bottom: 0.25rem;
 }
 
 .about-photo img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 58%;
 }
 
 .detail-list {
