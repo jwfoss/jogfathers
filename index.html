@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Jogfathers</title>
+  <meta name="description" content="A low-key running group for dads. Organized on WhatsApp with automated daily roll call." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+  <div class="viewport">
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-link" type="button" data-modal-open="about">About</button>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="logo-wrap">
+        <img
+          src="assets/logo.webp"
+          alt="The Jogfathers"
+          class="logo"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="hero-copy">
+        <p class="lead">Do the run. Leave the cannoli.</p>
+        <p class="subcopy">
+          Jogfathers is a low-key running group for dads, made or unmade. Join our Central Park syndicate or start your own.
+        </p>
+      </div>
+
+      <div class="actions">
+        <a href="#join" class="btn btn--primary" id="hero-join-btn" data-join-trigger>
+          Join Syndicate (Central Park)
+        </a>
+        <button type="button" class="btn btn--ghost" data-modal-open="syndicate">
+          Become a Don <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <!-- About Modal -->
+  <div class="modal-backdrop" id="modal-about" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close About dialog">&times;</button>
+      <p class="modal-eyebrow">The Family Business</p>
+      <h2 class="modal-title" id="about-title">About The Jogfathers</h2>
+      <div class="modal-body">
+        <p>
+          Don’t be fooled by the faux mob talk - Jogfathers is an extremely casual running community for dads who want to get a few miles in without the ceremony, ego, or pressure of a high-expectation “run club.”
+        </p>
+        <p>
+          All communication takes place in a WhatsApp group with help from our AI Consigliere.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start a Syndicate Modal -->
+  <div class="modal-backdrop" id="modal-syndicate" role="dialog" aria-modal="true" aria-labelledby="syndicate-title" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close Start a Syndicate dialog">&times;</button>
+      <p class="modal-eyebrow">Expand the Territory</p>
+      <h2 class="modal-title" id="syndicate-title">Start a Syndicate</h2>
+      <div class="modal-body">
+        <p>
+          Not in Central Park? Become a local Don and spin up your own Jogfathers syndicate.
+        </p>
+        <p>
+          All it takes is a couple of dads, a meetup spot, a recurring time slot, and a WhatsApp group with our AI Consigliere enabled.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <a href="mailto:jogfathersrunningclub@gmail.com?subject=Start%20a%20Jogfathers%20Syndicate" class="btn btn--primary" id="syndicate-contact-btn">
+          Become a Don
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Join Modal (shown until a direct WhatsApp invite URL is configured in script.js) -->
+  <div class="modal-backdrop" id="modal-join" role="dialog" aria-modal="true" aria-labelledby="join-title" hidden>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close Join dialog">&times;</button>
+      <p class="modal-eyebrow">Family First</p>
+      <h2 class="modal-title" id="join-title">Jogfathers Central Park</h2>
+      <div class="modal-body">
+        <p>Text 719.641.7417 to be added to the WhatsApp group</p>
+        <p>Day and times vary</p>
+        <div class="map-block">
+          <p>
+            Meetup spot:
+            <a
+              href="https://maps.app.goo.gl/AJ2cinZs4rkHbMZWA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-link"
+            >Jetstream/Sand Creek entrance</a>
+          </p>
+          <div class="map-frame">
+            <iframe
+              title="Jogfathers Central Park meetup spot"
+              src="https://maps.google.com/maps?q=39.76745,-104.880207&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
