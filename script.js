@@ -113,7 +113,7 @@ const CONFIG = {
   const syndicateBtn = document.getElementById("syndicate-contact-btn");
   if (syndicateBtn && CONFIG.contactEmail) {
     syndicateBtn.href = `mailto:${CONFIG.contactEmail}?subject=${encodeURIComponent(
-      "Start a Jogfathers Syndicate"
+      "New Jogfathers Syndicate"
     )}`;
   }
 
