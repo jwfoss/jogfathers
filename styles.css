@@ -457,6 +457,17 @@ body {
   outline: none;
 }
 
+/* Prevent mobile browsers from turning auto-detected phone numbers unreadable blue */
+a[href^="tel:"],
+a[x-apple-data-detectors] {
+  color: inherit;
+  text-decoration: none;
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
 /* Keyframes */
 @keyframes fadeIn {
   from {
