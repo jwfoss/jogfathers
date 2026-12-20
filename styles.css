@@ -64,7 +64,7 @@ body {
   appearance: none;
   background: none;
   border: none;
-  color: var(--text-muted);
+  color: #ffffff;
   font-family: var(--font-sans);
   font-size: 0.8125rem;
   font-weight: 400;
@@ -84,7 +84,7 @@ body {
   right: 0;
   bottom: 0;
   height: 1px;
-  background: var(--text);
+  background: #ffffff;
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 240ms var(--ease);
@@ -92,7 +92,7 @@ body {
 
 .nav-link:hover,
 .nav-link:focus-visible {
-  color: var(--text);
+  color: #ffffff;
   outline: none;
 }
 
@@ -455,12 +455,6 @@ body {
     height: auto;
     min-height: 100dvh;
     gap: 1.5rem;
-  }
-}
-
-@media (max-width: 520px) {
-  .site-header {
-    justify-content: center;
   }
 }
 
